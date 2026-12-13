@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Salik%20Hussain&fontSize=60&fontColor=ffffff&desc=Computer%20Science%20Undergraduate%20%7C%20Urdu%20NLP%20%7C%20RAG%20%7C%20Trustworthy%20AI&descSize=18&descAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Salik%20Hussain&fontSize=62&fontColor=ffffff&desc=AI%20%7C%20Urdu%20NLP%20%7C%20RAG%20%7C%20Trustworthy%20LLM%20Agents&descSize=19&descAlignY=66" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+Reliable+AI+Systems;Researching+Urdu-English+NLP;Exploring+Trustworthy+LLM+Agents;Developing+Open-Source+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;Building+Reliable+AI+Systems;Researching+Urdu-English+NLP;Developing+Open-Source+Projects" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salik-hussain-7822a1388)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:salikhussain71@gmail.com)
@@ -11,16 +11,20 @@
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/salikhussain)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/salikhussain71)
 
-![Followers](https://img.shields.io/github/followers/salikhussain593-code?style=flat-square&label=Followers)
+![Followers](https://img.shields.io/github/followers/salikhussain593-code?style=flat-square)
 ![Views](https://komarev.com/ghpvc/?username=salikhussain593-code&style=flat-square)
+
+[About](#-about-me) · [Projects](#-flagship-pakgov-rag) · [Skills](#️-tech-stack) · [Certificates](#-certifications) · [Roadmap](#️-roadmap)
 
 </div>
 
+---
+
 ## 👋 About Me
 
-- 🎓 BS Computer Science, **IQRA University Islamabad** (2026 – 2030)
-- 🔬 Focus: **Urdu NLP**, RAG and low-resource language AI
-- 🛡️ Exploring: **secure and trustworthy LLM agents**
+- 🎓 BS Computer Science, **IQRA University Islamabad** (2026–2030)
+- 🤖 Focus: **AI, Urdu NLP, RAG** and low-resource languages
+- 🛡️ Exploring: cross-lingual prompt injection in tool-using LLM agents
 - 🎯 Goal: a fully funded **MS in AI** abroad
 - 📍 Rawalpindi, Pakistan
 
@@ -35,35 +39,44 @@
 | AI Agents | Tool use, controlled execution |
 | Information Retrieval | Hybrid search and ranking |
 
-**Exploring next:** cross-lingual indirect prompt injection in tool-using LLM agents.
-
 ## 🚀 Flagship: PAKGOV-RAG
 
-Bilingual Urdu-English RAG over the Constitution of Pakistan, with page citations.
+Urdu-English RAG over the Constitution of Pakistan, with page citations.
 
 [![Repo](https://img.shields.io/badge/View-Repository-2F81F7?style=for-the-badge&logo=github)](https://github.com/salikhussain593-code/PAKGOV-RAG-project)
 ![Stars](https://img.shields.io/github/stars/salikhussain593-code/PAKGOV-RAG-project?style=for-the-badge)
 ![Chunks](https://img.shields.io/badge/Chunks-6711-success?style=for-the-badge)
 ![R@5](https://img.shields.io/badge/Recall@5-0.740-success?style=for-the-badge)
-![MRR](https://img.shields.io/badge/MRR-0.605-success?style=for-the-badge)
 
 | Retriever | R@1 | R@5 | MRR |
 |---|---|---|---|
 | BM25 | 0.360 | 0.640 | 0.469 |
-| Dense (multilingual MiniLM) | 0.440 | 0.620 | 0.535 |
+| Dense | 0.440 | 0.620 | 0.535 |
 | **Hybrid RRF** | **0.500** | **0.740** | **0.605** |
 
-- 50 verified questions: 15 English, 15 Urdu, 20 mixed
-- 37 answers cited a source; 13 returned "insufficient evidence"
-- Senate extension: 10 official PDFs, 1,080 chunks (2 scanned files await OCR)
+```mermaid
+flowchart LR
+    A[Question] --> B[BM25]
+    A --> C[FAISS]
+    B --> D[Rank Fusion]
+    C --> D
+    D --> E{Evidence?}
+    E -->|Yes| F[Cited answer]
+    E -->|No| G[Insufficient evidence]
+```
 
-## 🐍 Python Learning Log
+- 50 questions: 15 English, 15 Urdu, 20 mixed
+- 37 cited answers, 13 "insufficient evidence"
+- Senate extension: 10 official PDFs, 1,080 chunks
 
-Daily exercises, programs and notes, from basics upward.
+## 📂 More Projects
 
-[![Repo](https://img.shields.io/badge/View-Repository-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/salikhussain593-code/python-learning-log)
-
-**Earlier projects:** Pakistani CNIC Validator · Bilingual Word Frequency Analyzer · Student Expense Tracker
+| Project | About |
+|---|---|
+| [Python Learning Log](https://github.com/salikhussain593-code/python-learning-log) | Daily exercises and notes |
+| Pakistani CNIC Validator | Input validation tool |
+| Bilingual Word Frequency Analyzer | Two-language text analysis |
+| Student Expense Tracker | CS50P final project |
 
 ## 🛠️ Tech Stack
 
@@ -106,17 +119,17 @@ Daily exercises, programs and notes, from basics upward.
 
 | Qualification | Institution |
 |---|---|
-| BS Computer Science (2026 – 2030) | IQRA University Islamabad |
+| BS Computer Science (2026–2030) | IQRA University Islamabad |
 | FSc Pre-Medical | KIPS College |
 | Matriculation | Kohsar School and College |
 
 **Semester 1:** Programming Fundamentals (C++) · Pre-Calculus I · Applied Physics · Functional English · Application of ICT
 
-## 🗺️ Roadmap (Targets)
+## 🗺️ Roadmap
 
 ```mermaid
 timeline
-    title 2026 to 2030
+    title Planned 2026 to 2030
     2026-27 : Programming and math : Stronger PAKGOV-RAG
     2027-28 : DSA and ML : Embedding experiments
     2028-29 : Research papers : Research internships
@@ -132,7 +145,7 @@ pie showData
     "Products" : 6
 ```
 
-**Tests planned:** NCT · IELTS / TOEFL · GRE / GMAT
+**Clubs:** 5 planned · **Tests:** NCT, IELTS / TOEFL, GRE / GMAT
 
 **Target universities:** MBZUAI · KAUST · ETH Zurich · EPFL · TU Munich
 
@@ -153,6 +166,6 @@ pie showData
 
 ## 🤝 Let’s Collaborate
 
-Open to Urdu NLP, RAG, trustworthy AI and open-source work.
+Open to AI research, Urdu NLP, RAG and open-source work.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" />
