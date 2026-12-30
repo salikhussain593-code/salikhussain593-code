@@ -943,15 +943,37 @@ gantt
 6. **Targets are not facts.** Goals like stars, users and citations stay goals until I earn them.
 
 ---
+---
 
-## 🤝 Let's Connect
+## 🤝 Connect & Collaborate
 
-I welcome advice from researchers, students and engineers, especially in Urdu NLP, multilingual AI and trustworthy RAG. If you supervise undergraduate researchers, I would be grateful to hear from you.
+I actively welcome advice, technical discussions, and research partnerships from **researchers, students, and engineers**—particularly those working in **Urdu NLP, Multilingual AI, and Trustworthy RAG**. If you supervise undergraduate researchers or are exploring joint academic/open-source initiatives, let's connect!
 
-📧 **salikhussain71@gmail.com** · 💼 [LinkedIn](https://linkedin.com/in/salik-hussain-7822a1388) · 🌐 [Portfolio](https://salikhussain71-code.github.io) · 🔬 [ORCID](https://orcid.org/0009-0002-2163-1728)
+### 📬 Direct Channels
+
+| Platform | Link / Handle | Action |
+| :--- | :--- | :--- |
+| 📧 **Email** | [salikhussain71@gmail.com](mailto:salikhussain71@gmail.com) | Send a direct inquiry |
+| 💼 **LinkedIn** | [Salik Hussain](https://www.linkedin.com/in/salik-hussain-7822a1388/) | Professional network & updates |
+| 🌐 **Portfolio** | [salik.dev](https://salik.dev) | Explore my projects & research |
+| 💻 **GitHub** | [@salikhussain71-code](https://github.com/salikhussain71-code) | Follow for code & repositories |
+| 🔬 **ORCID** | [Research Profile](https://orcid.org/) | Academic publications & credentials |
+
+---
+
+### ⭐ Support & Contribute
+
+If you find this project impactful, consider supporting its development:
+
+* **⭐ Star** — Star this repository to boost visibility and help other researchers discover it.
+* **🍴 Fork** — Fork the repository to experiment, build extensions, or adapt it for your own research.
+* **🐛 Contribute** — Report reproducible bugs, suggest methodological improvements, or open a Pull Request.
+* **📢 Share** — Share this work with peers working in NLP and multilingual systems.
+* **🤝 Research Partnerships** — Serious discussions regarding methodology, evaluation, benchmarking, and sponsorships are always welcome.
+
+---
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=130&section=footer" width="100%"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%"/>
+  <p><em>Let's build useful, reproducible, and impactful AI systems through open collaboration. 💙</em></p>
 </div>
